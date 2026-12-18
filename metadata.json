@@ -1,0 +1,6 @@
+{
+  "name": "Mövenpick Restaurant & Hospitality Portal",
+  "description": "Public dining, table reservations, event enquiries, and unified staff restaurant management portal for Mövenpick.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
